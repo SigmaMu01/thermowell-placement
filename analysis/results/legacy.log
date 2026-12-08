@@ -1,0 +1,2 @@
+school {'shape': [8, 13, 30, 50], 'max_abs_diff': 0.0, 'share_exact': 1.0, 'share_within_0.01': 1.0, 'seconds': 3.6}
+zoi {'shape': [366, 13, 30, 50], 'frames': 366, 'first': '2024-12-15T07:00:00', 'last': '2025-12-15T07:00:00', 'bytes': 28548000, 'min': -24.270000457763672, 'max': 18.40999984741211, 'seconds': 102.9}

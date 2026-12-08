@@ -1,0 +1,580 @@
+{
+ "cold_season": {
+  "zoi": 199,
+  "school": 165
+ },
+ "params": {
+  "reference": "neighbors",
+  "method": "legacy_rbf",
+  "zmin": 0.5,
+  "zmax": 3.0,
+  "daily_thr_c": 0.5,
+  "min_score_c": 1.0,
+  "min_z": 2.5,
+  "min_persistence": 0.5
+ },
+ "grid": {
+  "daily_thr_c": [
+   0.25,
+   0.5,
+   1.0
+  ],
+  "min_score_c": [
+   0.75,
+   1.0,
+   1.25
+  ],
+  "min_z": [
+   2.0,
+   2.5,
+   3.0
+  ],
+  "min_persistence": [
+   0.3,
+   0.5,
+   0.7
+  ]
+ },
+ "zoi": {
+  "distance_m": {
+   "44-1": 15.16,
+   "44-2": 11.69,
+   "44-3": 8.65,
+   "44-4": 5.83,
+   "45-1": 13.29,
+   "45-2": 10.01,
+   "45-3": 1.9,
+   "45-4": 9.1,
+   "46-1": 15.71,
+   "46-2": 5.49,
+   "46-3": 8.31,
+   "46-4": 15.32,
+   "47-1": 21.12,
+   "47-2": 13.8,
+   "47-3": 17.05,
+   "47-4": 21.8,
+   "48-1": 28.3,
+   "48-2": 22.99,
+   "48-3": 25.35,
+   "48-4": 28.68
+  },
+  "neighbors": {
+   "table": {
+    "44-1": {
+     "score_c": -0.016,
+     "robust_z": 0.08,
+     "persistence": 0.035,
+     "flagged": false
+    },
+    "44-2": {
+     "score_c": 0.382,
+     "robust_z": 0.94,
+     "persistence": 0.377,
+     "flagged": false
+    },
+    "44-3": {
+     "score_c": -0.093,
+     "robust_z": -0.08,
+     "persistence": 0.121,
+     "flagged": false
+    },
+    "44-4": {
+     "score_c": -0.467,
+     "robust_z": -0.89,
+     "persistence": 0.0,
+     "flagged": false
+    },
+    "45-1": {
+     "score_c": 0.409,
+     "robust_z": 0.99,
+     "persistence": 0.373,
+     "flagged": false
+    },
+    "45-2": {
+     "score_c": -0.373,
+     "robust_z": -0.69,
+     "persistence": 0.0,
+     "flagged": false
+    },
+    "45-3": {
+     "score_c": 1.231,
+     "robust_z": 2.76,
+     "persistence": 0.616,
+     "flagged": true
+    },
+    "45-4": {
+     "score_c": -0.26,
+     "robust_z": -0.44,
+     "persistence": 0.227,
+     "flagged": false
+    },
+    "46-1": {
+     "score_c": 0.825,
+     "robust_z": 1.89,
+     "persistence": 0.763,
+     "flagged": false
+    },
+    "46-2": {
+     "score_c": -0.805,
+     "robust_z": -1.61,
+     "persistence": 0.0,
+     "flagged": false
+    },
+    "46-3": {
+     "score_c": 0.782,
+     "robust_z": 1.79,
+     "persistence": 0.682,
+     "flagged": false
+    },
+    "46-4": {
+     "score_c": -0.239,
+     "robust_z": -0.4,
+     "persistence": 0.025,
+     "flagged": false
+    },
+    "47-1": {
+     "score_c": -0.274,
+     "robust_z": -0.47,
+     "persistence": 0.01,
+     "flagged": false
+    },
+    "47-2": {
+     "score_c": -0.18,
+     "robust_z": -0.27,
+     "persistence": 0.0,
+     "flagged": false
+    },
+    "47-3": {
+     "score_c": -0.116,
+     "robust_z": -0.13,
+     "persistence": 0.171,
+     "flagged": false
+    },
+    "47-4": {
+     "score_c": -0.561,
+     "robust_z": -1.09,
+     "persistence": 0.0,
+     "flagged": false
+    },
+    "48-1": {
+     "score_c": 0.167,
+     "robust_z": 0.48,
+     "persistence": 0.09,
+     "flagged": false
+    },
+    "48-2": {
+     "score_c": 0.054,
+     "robust_z": 0.23,
+     "persistence": 0.276,
+     "flagged": false
+    },
+    "48-3": {
+     "score_c": 0.255,
+     "robust_z": 0.66,
+     "persistence": 0.0,
+     "flagged": false
+    },
+    "48-4": {
+     "score_c": 0.516,
+     "robust_z": 1.22,
+     "persistence": 0.553,
+     "flagged": false
+    }
+   },
+   "flagged": [
+    "45-3"
+   ],
+   "spearman_vs_distance": 0.126,
+   "perm_p": 0.5905,
+   "grid_outcomes": {
+    "—": 57,
+    "45-3": 24
+   },
+   "without_top": {
+    "chain": "45-3",
+    "spearman": 0.314,
+    "perm_p": 0.1897
+   }
+  },
+  "median": {
+   "table": {
+    "44-1": {
+     "score_c": -0.108,
+     "robust_z": -0.12,
+     "persistence": 0.0,
+     "flagged": false
+    },
+    "44-2": {
+     "score_c": 0.884,
+     "robust_z": 1.29,
+     "persistence": 0.749,
+     "flagged": false
+    },
+    "44-3": {
+     "score_c": 1.174,
+     "robust_z": 1.7,
+     "persistence": 0.739,
+     "flagged": false
+    },
+    "44-4": {
+     "score_c": 0.035,
+     "robust_z": 0.08,
+     "persistence": 0.095,
+     "flagged": false
+    },
+    "45-1": {
+     "score_c": -0.082,
+     "robust_z": -0.08,
+     "persistence": 0.097,
+     "flagged": false
+    },
+    "45-2": {
+     "score_c": -0.483,
+     "robust_z": -0.65,
+     "persistence": 0.0,
+     "flagged": false
+    },
+    "45-3": {
+     "score_c": 1.239,
+     "robust_z": 1.79,
+     "persistence": 0.692,
+     "flagged": false
+    },
+    "45-4": {
+     "score_c": -0.455,
+     "robust_z": -0.61,
+     "persistence": 0.0,
+     "flagged": false
+    },
+    "46-1": {
+     "score_c": 0.285,
+     "robust_z": 0.44,
+     "persistence": 0.424,
+     "flagged": false
+    },
+    "46-2": {
+     "score_c": -0.477,
+     "robust_z": -0.64,
+     "persistence": 0.0,
+     "flagged": false
+    },
+    "46-3": {
+     "score_c": 1.081,
+     "robust_z": 1.57,
+     "persistence": 0.692,
+     "flagged": false
+    },
+    "46-4": {
+     "score_c": -0.71,
+     "robust_z": -0.98,
+     "persistence": 0.0,
+     "flagged": false
+    },
+    "47-1": {
+     "score_c": -0.688,
+     "robust_z": -0.94,
+     "persistence": 0.07,
+     "flagged": false
+    },
+    "47-2": {
+     "score_c": -0.514,
+     "robust_z": -0.7,
+     "persistence": 0.0,
+     "flagged": false
+    },
+    "47-3": {
+     "score_c": 0.058,
+     "robust_z": 0.12,
+     "persistence": 0.075,
+     "flagged": false
+    },
+    "47-4": {
+     "score_c": -0.539,
+     "robust_z": -0.73,
+     "persistence": 0.0,
+     "flagged": false
+    },
+    "48-1": {
+     "score_c": 0.265,
+     "robust_z": 0.41,
+     "persistence": 0.141,
+     "flagged": false
+    },
+    "48-2": {
+     "score_c": -0.425,
+     "robust_z": -0.57,
+     "persistence": 0.156,
+     "flagged": false
+    },
+    "48-3": {
+     "score_c": 0.968,
+     "robust_z": 1.41,
+     "persistence": 0.719,
+     "flagged": false
+    },
+    "48-4": {
+     "score_c": 1.058,
+     "robust_z": 1.54,
+     "persistence": 0.739,
+     "flagged": false
+    }
+   },
+   "flagged": [],
+   "spearman_vs_distance": -0.144,
+   "perm_p": 0.5432,
+   "grid_outcomes": {
+    "—": 81
+   },
+   "without_top": {
+    "chain": "45-3",
+    "spearman": -0.002,
+    "perm_p": 0.9971
+   }
+  }
+ },
+ "school": {
+  "distance_m": {
+   "49-1": 8.23,
+   "49-2": 8.9,
+   "49-3": 2.2,
+   "49-4": 0.99,
+   "50-1": 4.77,
+   "50-2": 1.1,
+   "50-3": 2.49,
+   "50-4": 2.6,
+   "51-1": 3.7,
+   "51-2": 1.36,
+   "51-3": 4.19,
+   "51-4": 1.2,
+   "52-1": 3.21,
+   "52-2": 1.2,
+   "52-3": 4.93,
+   "52-4": 3.4
+  },
+  "neighbors": {
+   "table": {
+    "49-1": {
+     "score_c": 0.36,
+     "robust_z": 0.65,
+     "persistence": 0.376,
+     "flagged": false
+    },
+    "49-2": {
+     "score_c": -0.147,
+     "robust_z": -0.7,
+     "persistence": 0.224,
+     "flagged": false
+    },
+    "49-3": {
+     "score_c": 0.292,
+     "robust_z": 0.47,
+     "persistence": 0.158,
+     "flagged": false
+    },
+    "49-4": {
+     "score_c": -0.416,
+     "robust_z": -1.41,
+     "persistence": 0.012,
+     "flagged": false
+    },
+    "50-1": {
+     "score_c": 0.326,
+     "robust_z": 0.56,
+     "persistence": 0.244,
+     "flagged": false
+    },
+    "50-2": {
+     "score_c": 0.212,
+     "robust_z": 0.26,
+     "persistence": 0.195,
+     "flagged": false
+    },
+    "50-3": {
+     "score_c": -0.16,
+     "robust_z": -0.73,
+     "persistence": 0.085,
+     "flagged": false
+    },
+    "50-4": {
+     "score_c": -0.361,
+     "robust_z": -1.26,
+     "persistence": 0.0,
+     "flagged": false
+    },
+    "51-1": {
+     "score_c": -0.47,
+     "robust_z": -1.56,
+     "persistence": 0.043,
+     "flagged": false
+    },
+    "51-2": {
+     "score_c": 0.325,
+     "robust_z": 0.56,
+     "persistence": 0.378,
+     "flagged": false
+    },
+    "51-3": {
+     "score_c": 0.104,
+     "robust_z": -0.03,
+     "persistence": 0.244,
+     "flagged": false
+    },
+    "51-4": {
+     "score_c": -0.204,
+     "robust_z": -0.85,
+     "persistence": 0.067,
+     "flagged": false
+    },
+    "52-1": {
+     "score_c": 1.211,
+     "robust_z": 2.92,
+     "persistence": 0.585,
+     "flagged": true
+    },
+    "52-2": {
+     "score_c": -0.46,
+     "robust_z": -1.53,
+     "persistence": 0.0,
+     "flagged": false
+    },
+    "52-3": {
+     "score_c": 0.147,
+     "robust_z": 0.09,
+     "persistence": 0.207,
+     "flagged": false
+    },
+    "52-4": {
+     "score_c": 0.125,
+     "robust_z": 0.03,
+     "persistence": 0.098,
+     "flagged": false
+    }
+   },
+   "flagged": [
+    "52-1"
+   ],
+   "spearman_vs_distance": 0.303,
+   "perm_p": 0.2571,
+   "grid_outcomes": {
+    "—": 57,
+    "52-1": 24
+   },
+   "without_top": {
+    "chain": "52-1",
+    "spearman": 0.325,
+    "perm_p": 0.2349
+   }
+  },
+  "median": {
+   "table": {
+    "49-1": {
+     "score_c": 0.443,
+     "robust_z": 0.66,
+     "persistence": 0.485,
+     "flagged": false
+    },
+    "49-2": {
+     "score_c": 0.845,
+     "robust_z": 1.34,
+     "persistence": 0.521,
+     "flagged": false
+    },
+    "49-3": {
+     "score_c": 0.626,
+     "robust_z": 0.97,
+     "persistence": 0.527,
+     "flagged": false
+    },
+    "49-4": {
+     "score_c": -0.011,
+     "robust_z": -0.1,
+     "persistence": 0.03,
+     "flagged": false
+    },
+    "50-1": {
+     "score_c": 0.023,
+     "robust_z": -0.05,
+     "persistence": 0.037,
+     "flagged": false
+    },
+    "50-2": {
+     "score_c": 0.448,
+     "robust_z": 0.67,
+     "persistence": 0.488,
+     "flagged": false
+    },
+    "50-3": {
+     "score_c": -0.352,
+     "robust_z": -0.68,
+     "persistence": 0.024,
+     "flagged": false
+    },
+    "50-4": {
+     "score_c": -0.86,
+     "robust_z": -1.53,
+     "persistence": 0.0,
+     "flagged": false
+    },
+    "51-1": {
+     "score_c": -1.272,
+     "robust_z": -2.23,
+     "persistence": 0.0,
+     "flagged": false
+    },
+    "51-2": {
+     "score_c": -0.114,
+     "robust_z": -0.28,
+     "persistence": 0.177,
+     "flagged": false
+    },
+    "51-3": {
+     "score_c": 0.077,
+     "robust_z": 0.05,
+     "persistence": 0.36,
+     "flagged": false
+    },
+    "51-4": {
+     "score_c": -0.365,
+     "robust_z": -0.7,
+     "persistence": 0.201,
+     "flagged": false
+    },
+    "52-1": {
+     "score_c": 0.59,
+     "robust_z": 0.91,
+     "persistence": 0.61,
+     "flagged": false
+    },
+    "52-2": {
+     "score_c": -0.816,
+     "robust_z": -1.46,
+     "persistence": 0.024,
+     "flagged": false
+    },
+    "52-3": {
+     "score_c": 0.116,
+     "robust_z": 0.11,
+     "persistence": 0.226,
+     "flagged": false
+    },
+    "52-4": {
+     "score_c": 0.357,
+     "robust_z": 0.52,
+     "persistence": 0.305,
+     "flagged": false
+    }
+   },
+   "flagged": [],
+   "spearman_vs_distance": 0.315,
+   "perm_p": 0.2371,
+   "grid_outcomes": {
+    "—": 81
+   },
+   "without_top": {
+    "chain": "49-2",
+    "spearman": 0.168,
+    "perm_p": 0.5533
+   }
+  }
+ }
+}

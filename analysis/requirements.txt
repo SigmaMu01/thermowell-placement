@@ -1,0 +1,8 @@
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+pillow>=10.0
+# Только для data/frost-maker/server.py (HTTP-обёртка старого скрипта), анализу не нужны:
+# fastapi
+# uvicorn
+# python-multipart

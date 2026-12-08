@@ -1,0 +1,45 @@
+school: heat-source chains ['52-1'], compulsory ['52-1']; area 964.0 m², 16 chains, 221 piles, 930 candidates; Matérn-3/2 L=11.39 m nugget=0.181; q=1.687 tf/m²/floor; N 28.2..53.8 tf; piles outside entry zone 214
+geometric layouts done 11 s
+  SA[p95] N=3: train 2.65 (k-means start 3.58)
+  SA[p95] N=4: train 2.18 (k-means start 3.49)
+  SA[p95] N=5: train 2.47 (k-means start 3.44)
+  SA[p95] N=6: train 2.07 (k-means start 3.46)
+  SA[p95] N=7: train 2.04 (k-means start 3.24)
+  SA[p95] N=8: train 2.08 (k-means start 3.44)
+  SA[p95] N=9: train 1.91 (k-means start 3.06)
+  SA[p95] N=10: train 2.03 (k-means start 3.00)
+  SA[p95] N=11: train 1.77 (k-means start 2.56)
+  SA[p95] N=12: train 1.89 (k-means start 2.57)
+  SA[p95] N=13: train 1.66 (k-means start 2.63)
+  SA[p95] N=14: train 1.92 (k-means start 2.69)
+  SA[p95] N=15: train 1.75 (k-means start 2.65)
+  SA[p95] N=16: train 1.72 (k-means start 2.46)
+SA + elimination [p95] done 145 s
+  SA[max_season] N=3: train 6.53 (k-means start 11.60)
+  SA[max_season] N=4: train 5.41 (k-means start 11.64)
+  SA[max_season] N=5: train 5.39 (k-means start 10.43)
+  SA[max_season] N=6: train 5.67 (k-means start 11.19)
+  SA[max_season] N=7: train 4.96 (k-means start 10.67)
+  SA[max_season] N=8: train 5.49 (k-means start 12.24)
+  SA[max_season] N=9: train 5.04 (k-means start 11.69)
+  SA[max_season] N=10: train 4.68 (k-means start 11.66)
+  SA[max_season] N=11: train 4.69 (k-means start 11.25)
+  SA[max_season] N=12: train 5.04 (k-means start 9.72)
+  SA[max_season] N=13: train 5.09 (k-means start 9.64)
+  SA[max_season] N=14: train 5.25 (k-means start 9.74)
+  SA[max_season] N=15: train 5.23 (k-means start 9.57)
+  SA[max_season] N=16: train 4.25 (k-means start 10.59)
+SA + elimination [max_season] done 217 s
+  evaluated 1/287 layouts, 218 s
+  evaluated 26/287 layouts, 263 s
+  evaluated 51/287 layouts, 307 s
+  evaluated 76/287 layouts, 352 s
+  evaluated 101/287 layouts, 397 s
+  evaluated 126/287 layouts, 440 s
+  evaluated 151/287 layouts, 488 s
+  evaluated 176/287 layouts, 530 s
+  evaluated 201/287 layouts, 573 s
+  evaluated 226/287 layouts, 617 s
+  evaluated 251/287 layouts, 663 s
+  evaluated 276/287 layouts, 709 s
+done 730 s, 5740 evaluations

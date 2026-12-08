@@ -1,0 +1,53 @@
+zoi pipe imq_tuned season 2025-06-19T07:00:00 2025-11-23T07:00:00 158
+  imq_tuned/year_max: n=19 drop 48-3  year_max=1.10 season_max=1.03 P95=0.68 MAE=0.28
+  imq_tuned/year_max: n=18 drop 45-2  year_max=1.46 season_max=1.32 P95=0.76 MAE=0.28
+  imq_tuned/year_max: n=17 drop 46-1  year_max=1.63 season_max=1.33 P95=1.24 MAE=0.43
+  imq_tuned/year_max: n=16 drop 44-2  year_max=1.69 season_max=1.36 P95=1.26 MAE=0.44
+  imq_tuned/year_max: n=15 drop 44-4  year_max=1.99 season_max=1.99 P95=1.47 MAE=0.47
+  imq_tuned/year_max: n=14 drop 48-4  year_max=2.23 season_max=2.23 P95=1.48 MAE=0.51
+  imq_tuned/year_max: n=13 drop 48-2  year_max=2.56 season_max=2.21 P95=1.48 MAE=0.54
+  imq_tuned/year_max: n=12 drop 47-4  year_max=1.99 season_max=1.99 P95=1.48 MAE=0.50
+  imq_tuned/year_max: n=11 drop 47-1  year_max=2.24 season_max=2.05 P95=1.47 MAE=0.52
+  imq_tuned/year_max: n=10 drop 47-2  year_max=2.68 season_max=2.08 P95=1.67 MAE=0.64
+  imq_tuned/year_max: n= 9 drop 45-4  year_max=2.78 season_max=2.33 P95=1.66 MAE=0.62
+  imq_tuned/year_max: n= 8 drop 46-3  year_max=2.78 season_max=2.35 P95=1.81 MAE=0.77
+  imq_tuned/year_max: n= 7 drop 45-1  year_max=2.65 season_max=2.36 P95=1.81 MAE=0.77
+  imq_tuned/year_max: n= 6 drop 47-3  year_max=3.12 season_max=3.12 P95=1.70 MAE=0.72
+  imq_tuned/year_max: n= 5 drop 46-4  year_max=3.18 season_max=3.06 P95=1.91 MAE=0.88
+  imq_tuned/year_max: n= 4 drop 44-1  year_max=26.65 season_max=17.76 P95=6.13 MAE=1.49
+  imq_tuned/year_max: n= 3 drop 46-2  year_max=213.47 season_max=125.10 P95=29.61 MAE=5.80
+  imq_tuned/season_max: n=19 drop 46-4  year_max=1.80 season_max=0.52 P95=0.57 MAE=0.19
+  imq_tuned/season_max: n=18 drop 48-2  year_max=2.52 season_max=0.54 P95=0.57 MAE=0.19
+  imq_tuned/season_max: n=17 drop 48-3  year_max=2.55 season_max=0.88 P95=0.60 MAE=0.26
+  imq_tuned/season_max: n=16 drop 47-2  year_max=2.48 season_max=1.02 P95=1.20 MAE=0.42
+  imq_tuned/season_max: n=15 drop 44-2  year_max=2.48 season_max=1.20 P95=1.19 MAE=0.42
+  imq_tuned/season_max: n=14 drop 48-1  year_max=2.79 season_max=1.24 P95=1.21 MAE=0.43
+  imq_tuned/season_max: n=13 drop 44-1  year_max=2.80 season_max=1.28 P95=1.21 MAE=0.43
+  imq_tuned/season_max: n=12 drop 47-1  year_max=2.59 season_max=1.38 P95=2.06 MAE=0.75
+  imq_tuned/season_max: n=11 drop 45-1  year_max=3.50 season_max=1.54 P95=2.10 MAE=0.76
+  imq_tuned/season_max: n=10 drop 44-3  year_max=3.58 season_max=1.76 P95=2.10 MAE=0.76
+  imq_tuned/season_max: n= 9 drop 46-2  year_max=2.78 season_max=2.22 P95=2.14 MAE=0.77
+  imq_tuned/season_max: n= 8 drop 47-3  year_max=2.75 season_max=2.06 P95=2.10 MAE=0.81
+  imq_tuned/season_max: n= 7 drop 47-4  year_max=4.25 season_max=2.11 P95=3.38 MAE=1.38
+  imq_tuned/season_max: n= 6 drop 45-4  year_max=4.09 season_max=2.17 P95=3.27 MAE=1.32
+  imq_tuned/season_max: n= 5 drop 46-1  year_max=4.35 season_max=2.41 P95=3.64 MAE=1.61
+  imq_tuned/season_max: n= 4 drop 44-4  year_max=138.93 season_max=2.83 P95=3.78 MAE=1.67
+  imq_tuned/season_max: n= 3 drop 45-2  year_max=196.88 season_max=196.88 P95=31.32 MAE=5.96
+  imq_tuned/P95: n=19 drop 48-2  year_max=2.55 season_max=0.54 P95=0.44 MAE=0.14
+  imq_tuned/P95: n=18 drop 46-4  year_max=2.52 season_max=0.54 P95=0.57 MAE=0.19
+  imq_tuned/P95: n=17 drop 48-3  year_max=2.55 season_max=0.88 P95=0.60 MAE=0.26
+  imq_tuned/P95: n=16 drop 45-2  year_max=2.55 season_max=1.30 P95=0.75 MAE=0.26
+  imq_tuned/P95: n=15 drop 48-1  year_max=2.78 season_max=1.31 P95=0.76 MAE=0.27
+  imq_tuned/P95: n=14 drop 45-4  year_max=2.82 season_max=1.95 P95=0.77 MAE=0.29
+  imq_tuned/P95: n=13 drop 47-4  year_max=2.67 season_max=1.95 P95=0.80 MAE=0.29
+  imq_tuned/P95: n=12 drop 44-2  year_max=2.66 season_max=1.95 P95=0.91 MAE=0.39
+  imq_tuned/P95: n=11 drop 44-3  year_max=2.68 season_max=1.96 P95=1.11 MAE=0.46
+  imq_tuned/P95: n=10 drop 47-2  year_max=2.68 season_max=1.96 P95=1.34 MAE=0.49
+  imq_tuned/P95: n= 9 drop 45-1  year_max=2.62 season_max=2.27 P95=1.27 MAE=0.47
+  imq_tuned/P95: n= 8 drop 47-3  year_max=2.91 season_max=2.21 P95=1.89 MAE=0.75
+  imq_tuned/P95: n= 7 drop 46-1  year_max=2.96 season_max=1.92 P95=1.88 MAE=0.74
+  imq_tuned/P95: n= 6 drop 46-2  year_max=3.18 season_max=1.65 P95=1.77 MAE=0.71
+  imq_tuned/P95: n= 5 drop 44-1  year_max=4.45 season_max=4.45 P95=2.35 MAE=0.87
+  imq_tuned/P95: n= 4 drop 48-4  year_max=13.81 season_max=5.38 P95=2.40 MAE=0.88
+  imq_tuned/P95: n= 3 drop 46-3  year_max=136.64 season_max=106.11 P95=14.78 MAE=3.57
+{"year_max": 20, "season_max": 17, "P95": 12}

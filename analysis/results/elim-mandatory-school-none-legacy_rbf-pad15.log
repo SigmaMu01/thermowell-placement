@@ -1,0 +1,41 @@
+school none legacy_rbf season 2025-05-31T07:00:00 2025-11-16T07:00:00 170
+  legacy_rbf/year_max: n=15 drop 49-1  year_max=2.24 season_max=2.24 P95=0.87 MAE=0.35
+  legacy_rbf/year_max: n=14 drop 50-3  year_max=2.64 season_max=2.24 P95=0.88 MAE=0.35
+  legacy_rbf/year_max: n=13 drop 49-3  year_max=2.66 season_max=2.22 P95=0.88 MAE=0.35
+  legacy_rbf/year_max: n=12 drop 51-3  year_max=2.91 season_max=2.91 P95=0.88 MAE=0.35
+  legacy_rbf/year_max: n=11 drop 49-4  year_max=3.04 season_max=2.92 P95=0.92 MAE=0.33
+  legacy_rbf/year_max: n=10 drop 52-4  year_max=3.07 season_max=3.01 P95=0.92 MAE=0.33
+  legacy_rbf/year_max: n= 9 drop 50-2  year_max=3.26 season_max=3.03 P95=0.96 MAE=0.37
+  legacy_rbf/year_max: n= 8 drop 50-4  year_max=3.07 season_max=3.03 P95=1.02 MAE=0.38
+  legacy_rbf/year_max: n= 7 drop 49-2  year_max=4.10 season_max=3.06 P95=1.92 MAE=0.70
+  legacy_rbf/year_max: n= 6 drop 52-3  year_max=4.57 season_max=4.08 P95=1.97 MAE=0.74
+  legacy_rbf/year_max: n= 5 drop 51-1  year_max=4.68 season_max=4.11 P95=2.05 MAE=0.78
+  legacy_rbf/year_max: n= 4 drop 52-1  year_max=5.33 season_max=5.27 P95=2.84 MAE=1.27
+  legacy_rbf/year_max: n= 3 drop 50-1  year_max=5.83 season_max=5.35 P95=2.87 MAE=1.30
+  legacy_rbf/season_max: n=15 drop 49-3  year_max=2.58 season_max=0.49 P95=0.46 MAE=0.16
+  legacy_rbf/season_max: n=14 drop 50-4  year_max=3.38 season_max=0.64 P95=0.86 MAE=0.31
+  legacy_rbf/season_max: n=13 drop 49-2  year_max=3.43 season_max=0.77 P95=0.87 MAE=0.32
+  legacy_rbf/season_max: n=12 drop 50-3  year_max=3.23 season_max=1.16 P95=1.07 MAE=0.41
+  legacy_rbf/season_max: n=11 drop 50-2  year_max=3.84 season_max=1.45 P95=1.00 MAE=0.38
+  legacy_rbf/season_max: n=10 drop 51-1  year_max=4.91 season_max=1.66 P95=1.11 MAE=0.42
+  legacy_rbf/season_max: n= 9 drop 49-4  year_max=4.85 season_max=1.95 P95=1.12 MAE=0.42
+  legacy_rbf/season_max: n= 8 drop 50-1  year_max=5.19 season_max=2.06 P95=1.54 MAE=0.63
+  legacy_rbf/season_max: n= 7 drop 51-3  year_max=5.15 season_max=2.92 P95=1.53 MAE=0.59
+  legacy_rbf/season_max: n= 6 drop 52-4  year_max=4.92 season_max=3.04 P95=1.52 MAE=0.59
+  legacy_rbf/season_max: n= 5 drop 49-1  year_max=5.41 season_max=3.17 P95=1.82 MAE=0.84
+  legacy_rbf/season_max: n= 4 drop 52-3  year_max=5.45 season_max=4.11 P95=1.90 MAE=0.87
+  legacy_rbf/season_max: n= 3 drop 52-1  year_max=5.83 season_max=5.35 P95=2.87 MAE=1.30
+  legacy_rbf/P95: n=15 drop 49-3  year_max=2.58 season_max=0.49 P95=0.46 MAE=0.16
+  legacy_rbf/P95: n=14 drop 50-1  year_max=2.91 season_max=2.19 P95=0.56 MAE=0.19
+  legacy_rbf/P95: n=13 drop 50-3  year_max=2.91 season_max=2.20 P95=0.62 MAE=0.22
+  legacy_rbf/P95: n=12 drop 52-4  year_max=3.05 season_max=3.00 P95=0.68 MAE=0.22
+  legacy_rbf/P95: n=11 drop 50-2  year_max=3.09 season_max=3.00 P95=0.75 MAE=0.22
+  legacy_rbf/P95: n=10 drop 49-2  year_max=3.76 season_max=3.01 P95=0.96 MAE=0.34
+  legacy_rbf/P95: n= 9 drop 49-4  year_max=3.49 season_max=3.01 P95=0.99 MAE=0.29
+  legacy_rbf/P95: n= 8 drop 51-1  year_max=4.32 season_max=2.97 P95=0.99 MAE=0.32
+  legacy_rbf/P95: n= 7 drop 52-3  year_max=4.42 season_max=3.80 P95=1.17 MAE=0.44
+  legacy_rbf/P95: n= 6 drop 51-3  year_max=4.65 season_max=4.10 P95=1.35 MAE=0.50
+  legacy_rbf/P95: n= 5 drop 50-4  year_max=4.98 season_max=4.11 P95=1.57 MAE=0.61
+  legacy_rbf/P95: n= 4 drop 51-2  year_max=8.44 season_max=8.44 P95=1.89 MAE=0.74
+  legacy_rbf/P95: n= 3 drop 51-4  year_max=11.98 season_max=11.98 P95=2.04 MAE=0.96
+{"year_max": 16, "season_max": 13, "P95": 8}

@@ -1,0 +1,41 @@
+school 51-4 tin season 2025-06-15T07:00:00 2025-11-01T07:00:00 140
+  tin/year_max: n=15 drop 49-3  year_max=2.04 season_max=0.74 P95=0.82 MAE=0.30
+  tin/year_max: n=14 drop 49-1  year_max=2.22 season_max=2.22 P95=1.06 MAE=0.47
+  tin/year_max: n=13 drop 50-2  year_max=2.30 season_max=2.21 P95=1.08 MAE=0.48
+  tin/year_max: n=12 drop 49-4  year_max=2.40 season_max=1.90 P95=1.00 MAE=0.46
+  tin/year_max: n=11 drop 50-3  year_max=2.47 season_max=1.84 P95=0.94 MAE=0.43
+  tin/year_max: n=10 drop 50-4  year_max=2.52 season_max=1.85 P95=1.03 MAE=0.38
+  tin/year_max: n= 9 drop 52-4  year_max=2.79 season_max=2.55 P95=1.03 MAE=0.37
+  tin/year_max: n= 8 drop 52-1  year_max=3.36 season_max=3.35 P95=2.24 MAE=0.89
+  tin/year_max: n= 7 drop 51-2  year_max=3.76 season_max=3.29 P95=2.30 MAE=0.91
+  tin/year_max: n= 6 drop 49-2  year_max=4.19 season_max=3.30 P95=2.34 MAE=0.92
+  tin/year_max: n= 5 drop 52-3  year_max=5.05 season_max=3.65 P95=2.56 MAE=1.03
+  tin/year_max: n= 4 drop 50-1  year_max=5.07 season_max=4.94 P95=2.60 MAE=1.06
+  tin/year_max: n= 3 drop 51-3  year_max=6.09 season_max=6.09 P95=2.84 MAE=1.19
+  tin/season_max: n=15 drop 49-3  year_max=2.04 season_max=0.74 P95=0.82 MAE=0.30
+  tin/season_max: n=14 drop 50-4  year_max=2.81 season_max=1.01 P95=0.76 MAE=0.29
+  tin/season_max: n=13 drop 49-2  year_max=4.01 season_max=1.08 P95=1.39 MAE=0.52
+  tin/season_max: n=12 drop 50-2  year_max=4.40 season_max=1.13 P95=1.47 MAE=0.54
+  tin/season_max: n=11 drop 49-4  year_max=4.26 season_max=1.59 P95=1.31 MAE=0.52
+  tin/season_max: n=10 drop 50-3  year_max=4.10 season_max=1.85 P95=1.21 MAE=0.49
+  tin/season_max: n= 9 drop 49-1  year_max=4.34 season_max=1.85 P95=1.75 MAE=0.78
+  tin/season_max: n= 8 drop 50-1  year_max=4.79 season_max=1.94 P95=1.77 MAE=0.82
+  tin/season_max: n= 7 drop 52-4  year_max=4.92 season_max=2.58 P95=1.79 MAE=0.83
+  tin/season_max: n= 6 drop 51-1  year_max=5.41 season_max=3.03 P95=1.61 MAE=0.77
+  tin/season_max: n= 5 drop 52-3  year_max=5.35 season_max=2.94 P95=1.65 MAE=0.78
+  tin/season_max: n= 4 drop 51-3  year_max=5.39 season_max=3.11 P95=2.03 MAE=0.94
+  tin/season_max: n= 3 drop 52-1  year_max=5.91 season_max=4.00 P95=2.52 MAE=1.05
+  tin/P95: n=15 drop 50-2  year_max=3.41 season_max=1.21 P95=0.52 MAE=0.16
+  tin/P95: n=14 drop 51-3  year_max=3.80 season_max=3.80 P95=0.64 MAE=0.24
+  tin/P95: n=13 drop 50-3  year_max=3.80 season_max=3.80 P95=0.64 MAE=0.24
+  tin/P95: n=12 drop 50-1  year_max=3.80 season_max=3.80 P95=0.67 MAE=0.24
+  tin/P95: n=11 drop 52-4  year_max=3.80 season_max=3.80 P95=0.89 MAE=0.31
+  tin/P95: n=10 drop 50-4  year_max=3.80 season_max=3.80 P95=0.92 MAE=0.31
+  tin/P95: n= 9 drop 49-2  year_max=3.82 season_max=3.80 P95=1.05 MAE=0.40
+  tin/P95: n= 8 drop 49-4  year_max=3.94 season_max=3.80 P95=1.12 MAE=0.48
+  tin/P95: n= 7 drop 52-3  year_max=5.12 season_max=3.22 P95=1.14 MAE=0.55
+  tin/P95: n= 6 drop 49-1  year_max=5.12 season_max=3.20 P95=1.27 MAE=0.57
+  tin/P95: n= 5 drop 51-1  year_max=5.34 season_max=3.00 P95=1.20 MAE=0.53
+  tin/P95: n= 4 drop 49-3  year_max=5.39 season_max=3.11 P95=2.03 MAE=0.94
+  tin/P95: n= 3 drop 52-2  year_max=8.09 season_max=8.09 P95=2.15 MAE=1.13
+{"year_max": 16, "season_max": 15, "P95": 10}

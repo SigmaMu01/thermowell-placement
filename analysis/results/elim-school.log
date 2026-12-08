@@ -1,0 +1,53 @@
+school
+  legacy_rbf/max: n=15 drop 49-1  max=2.24 P99=1.34 P95=0.87 MAE=0.35
+  legacy_rbf/max: n=14 drop 50-3  max=2.64 P99=1.51 P95=0.88 MAE=0.35
+  legacy_rbf/max: n=13 drop 49-3  max=2.66 P99=1.50 P95=0.88 MAE=0.35
+  legacy_rbf/max: n=12 drop 51-3  max=2.91 P99=1.64 P95=0.88 MAE=0.35
+  legacy_rbf/max: n=11 drop 49-4  max=3.04 P99=1.90 P95=0.92 MAE=0.33
+  legacy_rbf/max: n=10 drop 52-4  max=3.07 P99=1.90 P95=0.92 MAE=0.33
+  legacy_rbf/max: n= 9 drop 50-2  max=3.26 P99=1.80 P95=0.96 MAE=0.37
+  legacy_rbf/max: n= 8 drop 50-4  max=3.07 P99=1.92 P95=1.02 MAE=0.38
+  legacy_rbf/max: n= 7 drop 49-2  max=4.10 P99=3.13 P95=1.92 MAE=0.70
+  legacy_rbf/max: n= 6 drop 52-3  max=4.57 P99=3.24 P95=1.97 MAE=0.74
+  legacy_rbf/max: n= 5 drop 51-1  max=4.68 P99=3.16 P95=2.05 MAE=0.78
+  legacy_rbf/max: n= 4 drop 52-1  max=5.33 P99=3.85 P95=2.84 MAE=1.27
+  legacy_rbf/max: n= 3 drop 50-1  max=5.83 P99=3.90 P95=2.87 MAE=1.30
+  legacy_rbf/P95: n=15 drop 49-3  max=2.58 P99=1.31 P95=0.46 MAE=0.16
+  legacy_rbf/P95: n=14 drop 50-1  max=2.91 P99=1.28 P95=0.56 MAE=0.19
+  legacy_rbf/P95: n=13 drop 50-3  max=2.91 P99=1.50 P95=0.62 MAE=0.22
+  legacy_rbf/P95: n=12 drop 52-4  max=3.05 P99=1.63 P95=0.68 MAE=0.22
+  legacy_rbf/P95: n=11 drop 50-2  max=3.09 P99=1.63 P95=0.75 MAE=0.22
+  legacy_rbf/P95: n=10 drop 49-2  max=3.76 P99=2.51 P95=0.96 MAE=0.34
+  legacy_rbf/P95: n= 9 drop 49-4  max=3.49 P99=1.68 P95=0.99 MAE=0.29
+  legacy_rbf/P95: n= 8 drop 51-1  max=4.32 P99=1.70 P95=0.99 MAE=0.32
+  legacy_rbf/P95: n= 7 drop 52-3  max=4.42 P99=1.71 P95=1.17 MAE=0.44
+  legacy_rbf/P95: n= 6 drop 51-3  max=4.65 P99=2.17 P95=1.35 MAE=0.50
+  legacy_rbf/P95: n= 5 drop 50-4  max=4.98 P99=2.95 P95=1.57 MAE=0.61
+  legacy_rbf/P95: n= 4 drop 51-2  max=8.44 P99=3.32 P95=1.89 MAE=0.74
+  legacy_rbf/P95: n= 3 drop 51-4  max=11.98 P99=4.97 P95=2.04 MAE=0.96
+  imq_tuned/max: n=15 drop 49-1  max=2.49 P99=1.78 P95=0.91 MAE=0.22
+  imq_tuned/max: n=14 drop 50-3  max=2.73 P99=1.76 P95=0.91 MAE=0.23
+  imq_tuned/max: n=13 drop 51-3  max=3.05 P99=1.79 P95=0.99 MAE=0.31
+  imq_tuned/max: n=12 drop 49-3  max=3.13 P99=1.75 P95=0.99 MAE=0.31
+  imq_tuned/max: n=11 drop 49-4  max=3.34 P99=2.14 P95=1.03 MAE=0.32
+  imq_tuned/max: n=10 drop 52-4  max=3.44 P99=2.14 P95=1.03 MAE=0.32
+  imq_tuned/max: n= 9 drop 49-2  max=3.54 P99=2.42 P95=1.38 MAE=0.33
+  imq_tuned/max: n= 8 drop 50-4  max=3.72 P99=2.30 P95=1.30 MAE=0.46
+  imq_tuned/max: n= 7 drop 50-2  max=3.56 P99=2.73 P95=1.35 MAE=0.47
+  imq_tuned/max: n= 6 drop 52-3  max=4.72 P99=2.76 P95=1.31 MAE=0.46
+  imq_tuned/max: n= 5 drop 51-1  max=5.35 P99=2.75 P95=1.34 MAE=0.47
+  imq_tuned/max: n= 4 drop 50-1  max=5.92 P99=4.25 P95=2.72 MAE=1.06
+  imq_tuned/max: n= 3 drop 52-1  max=6.97 P99=5.13 P95=2.77 MAE=1.03
+  imq_tuned/P95: n=15 drop 49-3  max=3.50 P99=1.12 P95=0.51 MAE=0.18
+  imq_tuned/P95: n=14 drop 50-2  max=4.15 P99=1.69 P95=0.67 MAE=0.22
+  imq_tuned/P95: n=13 drop 50-1  max=4.20 P99=1.72 P95=0.72 MAE=0.23
+  imq_tuned/P95: n=12 drop 50-3  max=4.02 P99=1.66 P95=0.84 MAE=0.25
+  imq_tuned/P95: n=11 drop 52-4  max=4.02 P99=1.90 P95=0.89 MAE=0.29
+  imq_tuned/P95: n=10 drop 52-3  max=4.73 P99=1.95 P95=0.99 MAE=0.29
+  imq_tuned/P95: n= 9 drop 49-2  max=4.73 P99=2.21 P95=1.01 MAE=0.29
+  imq_tuned/P95: n= 8 drop 49-4  max=4.73 P99=1.93 P95=1.03 MAE=0.33
+  imq_tuned/P95: n= 7 drop 51-3  max=4.78 P99=1.96 P95=1.04 MAE=0.35
+  imq_tuned/P95: n= 6 drop 51-1  max=5.27 P99=1.95 P95=1.27 MAE=0.38
+  imq_tuned/P95: n= 5 drop 51-2  max=8.45 P99=3.27 P95=1.62 MAE=0.51
+  imq_tuned/P95: n= 4 drop 52-1  max=8.28 P99=4.78 P95=1.75 MAE=0.79
+  imq_tuned/P95: n= 3 drop 49-1  max=8.30 P99=4.86 P95=2.14 MAE=0.87
