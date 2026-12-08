@@ -5,3 +5,11 @@ venv/
 
 # Промежуточные результаты анализа: большие pickle-файлы, пересоздаются скриптами
 *.pkl
+
+# Промежуточные файлы сборки статьи
+final/article/*.aux
+final/article/*.log
+final/article/*.out
+final/article/*.toc
+final/article/*.synctex.gz
+final/article/article-docx.tex
